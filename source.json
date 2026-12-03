@@ -14,6 +14,16 @@
       "iconURL": "https://abgrund233-stack.github.io/yangshizi-reader-ios-updates/icon.png",
       "versions": [
         {
+          "version": "1.3.2",
+          "buildVersion": "43",
+          "minOSVersion": "17.0",
+          "date": "2026-12-03T10:40:58.382826Z",
+          "size": 503000,
+          "sha256": "62905a53a021bef32b7fe8d3130beed226cd1828cb8b61ac326378f69836df7f",
+          "downloadURL": "https://github.com/abgrund233-stack/yangshizi-reader-ios-updates/releases/download/v1.3.2-43/YangshiziReader.ipa",
+          "localizedDescription": "在 Aa → 字体与主题 → 单手翻页按钮中，分别调节按钮底色和箭头的 0–100% 不透明度，实时预览并自动保存。两颗按钮可分别拖动调整位置，拖动时不触发翻页；左右手、内外屏、横竖屏及半折状态分别记忆，提供重置按钮位置。"
+        },
+        {
           "version": "1.3.1",
           "buildVersion": "42",
           "minOSVersion": "17.0",
