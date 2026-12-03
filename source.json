@@ -14,6 +14,16 @@
       "iconURL": "https://abgrund233-stack.github.io/yangshizi-reader-ios-updates/icon.png",
       "versions": [
         {
+          "version": "1.3.4",
+          "buildVersion": "45",
+          "minOSVersion": "17.0",
+          "date": "2026-12-03T11:02:43.293614Z",
+          "size": 508077,
+          "sha256": "48ba693bc08be1ed13b2546c23865225a79c133a52631a60c27246991b58a9bf",
+          "downloadURL": "https://github.com/abgrund233-stack/yangshizi-reader-ios-updates/releases/download/v1.3.4-45/YangshiziReader.ipa",
+          "localizedDescription": "打开阅读操作菜单时不再隐藏单手翻页按钮。Aa → 按钮，或点击模式菜单 → 按钮不透明度，可在正文上打开可拖动的调节小面板；底色和箭头独立实时更新，无底部设置页遮挡、无背景变暗。调节期间屏蔽误翻页，完成后恢复阅读，设置自动保存。菜单展开不改变按钮的保存位置。"
+        },
+        {
           "version": "1.3.3",
           "buildVersion": "44",
           "minOSVersion": "17.0",
