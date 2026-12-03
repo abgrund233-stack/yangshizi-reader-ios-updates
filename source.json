@@ -14,6 +14,16 @@
       "iconURL": "https://abgrund233-stack.github.io/yangshizi-reader-ios-updates/icon.png",
       "versions": [
         {
+          "version": "1.3.3",
+          "buildVersion": "44",
+          "minOSVersion": "17.0",
+          "date": "2026-12-03T10:44:22.264256Z",
+          "size": 502603,
+          "sha256": "77be104a60fc20a1efadd5b9f81b9400e81ccbe168d47196d4990622d181204e",
+          "downloadURL": "https://github.com/abgrund233-stack/yangshizi-reader-ios-updates/releases/download/v1.3.3-44/YangshiziReader.ipa",
+          "localizedDescription": "每种屏幕状态独立记忆翻页按钮位置：首次进入该状态使用默认位置，手动拖动后固定保存，之后切回恢复对应位置。改用完整窗口判断内外屏和横竖屏，避免菜单或工具栏改变阅读区域时误判状态；折叠与旋转布局完成后再恢复位置，不覆盖其他状态的设置。"
+        },
+        {
           "version": "1.3.2",
           "buildVersion": "43",
           "minOSVersion": "17.0",
